@@ -1,0 +1,27 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:spawn_rules": {
+        "description": {
+            "identifier": "minecraft:zombie_villager",
+            "population_control": "monster"
+        },
+        "conditions": [
+            {
+                "minecraft:spawns_underground": {},
+                "minecraft:weight": { "default": 35 },
+                "minecraft:biome_filter": { "test": "has_biome_tag", "value": "overworld" }
+            },
+            {
+                "minecraft:spawns_on_surface": {},
+                "minecraft:brightness_filter": { "min": 0, "max": 7, "adjust_for_weather": true },
+                "minecraft:weight": { "default": 35 },
+                "minecraft:biome_filter": { "test": "has_biome_tag", "value": "overworld" }
+            },
+            {
+                "minecraft:spawns_on_surface": {},
+                "minecraft:weight": { "default": 15 },
+                "minecraft:biome_filter": { "test": "has_biome_tag", "value": "overworld" }
+            }
+        ]
+    }
+}
