@@ -6,7 +6,7 @@
 
 ## 📥 Скачать
 
-[⬇️ Скачать NecroT Tweaked (v1.0.0)](https://github.com/Kurbanou/NecroT-FAR-/blob/main/NecroT_far.mcpack)
+[⬇️ Скачать NecroT Tweaked (v1.0.0)](https://github.com/Kurbanou/NecroT-FAR-/raw/main/NecroT_far.mcpack)
 
 ## ✨ Что изменено
 
